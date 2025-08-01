@@ -1,0 +1,125 @@
+<html>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Flex Layout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    .upper {
+      flex: 6;
+      display: flex;
+      gap: 16px;
+      
+    }
+    .upper-left {
+      flex: 1;
+      background: pink;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .upper-right {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .upper-right-top {
+      flex: 1;
+      background: yellow;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .upper-right-bottom {
+      flex: 1;
+      display: flex;
+      flex-direction: row;
+      gap: 8px;
+      
+    }
+    .upper-right-bottom-left, .upper-right-bottom-right {
+      flex: 1;
+      background: #b2c4c788;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lower {
+      flex: 4;
+      display: flex;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .lower-part {
+      background: #f3e3c3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lower-part:nth-child(1),
+    .lower-part:nth-child(2) {
+      flex: 2.5;
+      background : grey
+    }
+    .lower-part:nth-child(3) {
+      flex: 5;
+      background : skyblue;
+    }
+    @media (max-width: 768px) {
+      .upper, .lower {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .upper-right {
+        flex-direction: column;
+        gap: 8px;
+      }
+      .lower {
+        margin-top: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="upper">
+      <div class="upper-left">1</div>
+      <div class="upper-right">
+        <div class="upper-right-top">2</div>
+        <div class="upper-right-bottom">
+          <div class="upper-right-bottom-left">3</div>
+          <div class="upper-right-bottom-right">4</div>
+        </div>
+      .upper-right-bottom {
+        flex-direction: column;
+      }
+      </div>
+    </div>
+    <div class="lower">
+      <div class="lower-part">5</div>
+      <div class="lower-part">6</div>
+      <div class="lower-part">7</div>
+    </div>
+  </div>
+</body>
+</html>
+</html>
